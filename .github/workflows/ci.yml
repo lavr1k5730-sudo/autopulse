@@ -41,12 +41,15 @@ jobs:
 
       - name: Decode Release Keystore (if configured)
         id: keystore
-        if: ${{ secrets.RELEASE_KEYSTORE_BASE64 != '' }}
         env:
           KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
         run: |
-          echo "$KEYSTORE_B64" | base64 --decode > app/release.keystore
-          echo "available=true" >> "$GITHUB_OUTPUT"
+          if [[ -n "$KEYSTORE_B64" ]]; then
+            echo "$KEYSTORE_B64" | base64 --decode > app/release.keystore
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Build Release APK & AAB (Google Play ready)
         if: steps.keystore.outputs.available == 'true'
