@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoPulse</string>
+
+    <!-- Tabs -->
+    <string name="tab_overview">Overview</string>
+    <string name="tab_logbook">Logbook</string>
+    <string name="tab_analytics">Analytics</string>
+    <string name="tab_service">Service</string>
+    <string name="tab_more">More</string>
+
+    <!-- Periods -->
+    <string name="period_month">Month</string>
+    <string name="period_quarter">Quarter</string>
+    <string name="period_year">Year</string>
+    <string name="period_all">All time</string>
+    <string name="period_label_month">This month</string>
+    <string name="period_label_quarter">This quarter</string>
+    <string name="period_label_year">Year %1$d</string>
+    <string name="period_label_all">All time</string>
+
+    <!-- Fuel & Powertrain -->
+    <string name="fuel_petrol">Petrol</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_lpg">LPG</string>
+    <string name="fuel_cng">CNG</string>
+    <string name="fuel_electric">Electric</string>
+
+    <string name="powertrain_petrol">Petrol</string>
+    <string name="powertrain_diesel">Diesel</string>
+    <string name="powertrain_bifuel_lpg">LPG + Petrol</string>
+    <string name="powertrain_bifuel_cng">CNG + Petrol</string>
+    <string name="powertrain_hybrid">Hybrid (HEV)</string>
+    <string name="powertrain_phev">Plug-in Hybrid (PHEV)</string>
+    <string name="powertrain_electric">Electric (EV)</string>
+
+    <!-- Driving modes -->
+    <string name="mode_mixed">Mixed</string>
+    <string name="mode_city">City</string>
+    <string name="mode_highway">Highway</string>
+    <string name="mode_offroad">Off-road</string>
+
+    <!-- Seasons -->
+    <string name="season_winter">Winter</string>
+    <string name="season_spring">Spring</string>
+    <string name="season_summer">Summer</string>
+    <string name="season_autumn">Autumn</string>
+
+    <!-- Expense categories -->
+    <string name="cat_maintenance">Maintenance / Oil</string>
+    <string name="cat_lpg_service">LPG Service</string>
+    <string name="cat_repair">Repairs</string>
+    <string name="cat_tires">Tires</string>
+    <string name="cat_insurance">Insurance</string>
+    <string name="cat_tax_fines">Taxes &amp; Fines</string>
+    <string name="cat_wash_care">Wash &amp; Care</string>
+    <string name="cat_parking_tolls">Parking &amp; Tolls</string>
+    <string name="cat_accessories">Accessories</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="all">All</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+    <string name="done">Done</string>
+    <string name="no_data">No data yet</string>
+    <string name="search_hint">Search station, title, notes…</string>
+
+    <!-- Onboarding & Garage -->
+    <string name="welcome_title">Welcome to AutoPulse</string>
+    <string name="welcome_subtitle">Add your first vehicle or import history from prado-fuel / Fuelmeter.</string>
+    <string name="add_vehicle">Add Vehicle</string>
+    <string name="edit_vehicle">Edit Vehicle</string>
+    <string name="garage_title">My Garage</string>
+    <string name="vehicle_name">Vehicle name</string>
+    <string name="vehicle_name_hint">e.g. Prado 150, Civic, Model 3</string>
+    <string name="vehicle_make">Make (optional)</string>
+    <string name="vehicle_model">Model (optional)</string>
+    <string name="vehicle_year">Year</string>
+    <string name="vehicle_plate">License plate</string>
+    <string name="powertrain_label">Powertrain</string>
+    <string name="currency_label">Currency</string>
+    <string name="distance_unit_label">Distance unit</string>
+    <string name="volume_unit_label">Liquid unit</string>
+    <string name="savings_settings_title">LPG / EV Savings Baseline (optional)</string>
+    <string name="baseline_petrol_label">Baseline petrol consumption (L/100km)</string>
+    <string name="reference_petrol_price_label">Reference petrol price</string>
+    <string name="conversion_cost_label">LPG kit / conversion cost</string>
+    <string name="delete_vehicle_title">Delete vehicle?</string>
+    <string name="delete_vehicle_msg">All refills, expenses, and reminders for this vehicle will be permanently deleted.</string>
+
+    <!-- Dashboard -->
+    <string name="total_ownership_cost">Total vehicle spending</string>
+    <string name="fuel_cost_label">Fuel</string>
+    <string name="service_cost_label">Service &amp; Costs</string>
+    <string name="real_cost_per_unit">True cost per %1$s</string>
+    <string name="fuel_only_cost">Fuel only</string>
+    <string name="tco_total_cost">Total TCO</string>
+    <string name="consumption_title">Consumption (%1$s)</string>
+    <string name="vs_previous">vs prev.</string>
+    <string name="anomaly_title">Consumption increased by +%1$d%%</string>
+    <string name="anomaly_subtitle">Recent avg %1$s vs baseline %2$s. Consider checking filters, tires, or LPG tuning.</string>
+    <string name="savings_title">Estimated Savings</string>
+    <string name="savings_subtitle">Saved %1$s (%2$d%%) vs petrol-only</string>
+    <string name="payback_label">Kit payback: %1$d%%</string>
+    <string name="forecast_title">Forecast</string>
+    <string name="next_refill">Next refill</string>
+    <string name="daily_mileage">Daily mileage</string>
+    <string name="avg_refill">Avg refill</string>
+    <string name="trip_calc_short">Trip</string>
+    <string name="upcoming_service">Upcoming Service</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="see_all">All</string>
+    <string name="btn_add_refill">Refill</string>
+    <string name="btn_scan_receipt">Scan</string>
+    <string name="btn_add_expense">Service</string>
+    <string name="backup_due_title">Time to back up</string>
+    <string name="backup_due_msg">Over 30 days since last backup. Tap to save a copy.</string>
+
+    <!-- Edit Refill & OCR -->
+    <string name="new_refill">New Refill</string>
+    <string name="edit_refill">Edit Refill</string>
+    <string name="scan_receipt_btn">Scan Receipt (OCR)</string>
+    <string name="take_photo">Camera</string>
+    <string name="pick_gallery">Gallery</string>
+    <string name="ocr_scanning">Reading receipt…</string>
+    <string name="ocr_success">Receipt parsed — verify values</string>
+    <string name="ocr_partial">Parsed partial data — check fields</string>
+    <string name="ocr_failed">Could not read numbers from receipt</string>
+    <string name="quantity_label">Quantity</string>
+    <string name="total_sum_label">Total</string>
+    <string name="unit_price_label">Price / %1$s</string>
+    <string name="auto_calc_hint">Enter total from receipt — unit price recalculates automatically (and vice versa)</string>
+    <string name="odometer_label">Odometer</string>
+    <string name="last_odometer_hint">Last: %1$s</string>
+    <string name="odometer_lower_warn">Lower than last reading (%1$s). Fine if logging a past refill.</string>
+    <string name="full_tank_label">Full tank / full charge</string>
+    <string name="full_tank_hint">Enables exact tank-to-tank consumption</string>
+    <string name="missed_prev_label">Missed previous refill</string>
+    <string name="missed_prev_hint">Resets consumption cycle cleanly</string>
+    <string name="station_label">Gas station / Charger</string>
+    <string name="driving_mode_label">Driving mode</string>
+    <string name="comment_label">Notes (optional)</string>
+    <string name="delete_refill_title">Delete refill?</string>
+    <string name="delete_refill_msg">This refill entry will be removed permanently.</string>
+
+    <!-- Edit Expense -->
+    <string name="new_expense">New Expense / Service</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="expense_title_label">Title</string>
+    <string name="expense_title_hint">e.g. Oil &amp; filters, LPG service, Insurance</string>
+    <string name="expense_amount_label">Amount</string>
+    <string name="expense_category_label">Category</string>
+    <string name="service_provider_label">Workshop / Provider (optional)</string>
+    <string name="delete_expense_title">Delete expense?</string>
+    <string name="delete_expense_msg">This expense entry will be removed permanently.</string>
+
+    <!-- Logbook -->
+    <string name="logbook_title">Logbook</string>
+    <string name="filter_all">All</string>
+    <string name="filter_refills">Fuel</string>
+    <string name="filter_expenses">Service</string>
+    <string name="badge_partial">Partial</string>
+    <string name="badge_missed">Missed prev</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Analytics</string>
+    <string name="chart_monthly_tco">Monthly Spending (Fuel + Service)</string>
+    <string name="chart_consumption_trend">Tank-to-Tank Consumption &amp; Trend</string>
+    <string name="chart_cost_per_km">Cost per %1$s (Fuel vs TCO)</string>
+    <string name="chart_price_history">Fuel Price History</string>
+    <string name="chart_tap_hint">Tap or drag on chart for exact values</string>
+    <string name="seasonality_title">Seasonality Comparison</string>
+    <string name="stations_title">Gas Station Rating</string>
+    <string name="driving_modes_title">By Driving Mode</string>
+    <string name="expense_breakdown_title">Service &amp; Expense Breakdown</string>
+    <string name="range_6m">6M</string>
+    <string name="range_12m">12M</string>
+    <string name="range_all">All</string>
+
+    <!-- Service & Reminders -->
+    <string name="service_title">Service &amp; Reminders</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="edit_reminder">Edit Reminder</string>
+    <string name="reminder_title_label">Service task</string>
+    <string name="reminder_interval_km">Interval (distance)</string>
+    <string name="reminder_interval_months">Interval (months)</string>
+    <string name="reminder_next_odo">Next due odometer</string>
+    <string name="reminder_next_date">Next due date</string>
+    <string name="mark_done">Mark Done</string>
+    <string name="mark_done_dialog_title">Complete service task</string>
+    <string name="mark_done_cost_hint">Cost (optional — logs to Expenses)</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_due_soon">Due soon</string>
+    <string name="status_ok">On track</string>
+    <string name="remaining_km">%1$s left</string>
+    <string name="overdue_km">Overdue by %1$s</string>
+    <string name="remaining_days">%1$d d left</string>
+    <string name="overdue_days">Overdue %1$d d</string>
+
+    <!-- Calculator -->
+    <string name="calculator_title">Trip Calculator</string>
+    <string name="distance_label">Distance</string>
+    <string name="round_trip_label">Round trip</string>
+    <string name="passengers_label">Split between passengers</string>
+    <string name="per_person">Per person (%1$d)</string>
+    <string name="enter_distance_prompt">Enter trip distance</string>
+    <string name="with_tco_title">Including maintenance &amp; TCO</string>
+
+    <!-- More, Backup & Settings -->
+    <string name="more_title">Garage &amp; Settings</string>
+    <string name="appearance_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="language_title">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="backup_section_title">Backup &amp; Export</string>
+    <string name="save_json_backup">Save Full Backup (JSON)</string>
+    <string name="save_json_subtitle">All vehicles, refills, expenses, and reminders</string>
+    <string name="restore_json_backup">Restore from Backup (JSON)</string>
+    <string name="restore_json_subtitle">Replaces current database with AutoPulse backup</string>
+    <string name="auto_backup_title">Scheduled Auto-Backup</string>
+    <string name="auto_backup_subtitle">Automatically saves JSON backup to chosen folder (e.g. Google Drive / Documents)</string>
+    <string name="select_backup_folder">Choose Auto-Backup Folder</string>
+    <string name="export_csv_title">Export Vehicle to CSV</string>
+    <string name="export_csv_subtitle">Spreadsheet for Excel or Google Sheets</string>
+    <string name="import_section_title">Import History</string>
+    <string name="import_prado_title">Import from prado-fuel (JSON)</string>
+    <string name="import_prado_subtitle">Imports refills into current vehicle without duplicates</string>
+    <string name="import_legacy_title">Import from Fuelmeter (.db3)</string>
+    <string name="import_legacy_subtitle">Imports SQLite backup from legacy app without duplicates</string>
+    <string name="notifications_title">Service Reminder Notifications</string>
+    <string name="notifications_subtitle">Daily local check for upcoming or overdue maintenance</string>
+    <string name="last_backup_label">Last backup: %1$s</string>
+    <string name="no_backup_yet">No backup created yet</string>
+    <string name="restore_confirm_title">Restore from backup?</string>
+    <string name="restore_confirm_msg">All current vehicles and records will be replaced by the backup file.</string>
+    <string name="privacy_footer">AutoPulse · 100% local on-device storage · Zero tracking</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Service Reminders</string>
+    <string name="notif_channel_service_desc">Alerts when vehicle maintenance is due soon or overdue</string>
+    <string name="notif_service_title">%1$s — Maintenance Reminder</string>
+</resources>

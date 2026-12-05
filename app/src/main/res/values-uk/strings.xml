@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoPulse</string>
+
+    <!-- Tabs -->
+    <string name="tab_overview">Огляд</string>
+    <string name="tab_logbook">Журнал</string>
+    <string name="tab_analytics">Аналітика</string>
+    <string name="tab_service">ТО</string>
+    <string name="tab_more">Ще</string>
+
+    <!-- Periods -->
+    <string name="period_month">Місяць</string>
+    <string name="period_quarter">Квартал</string>
+    <string name="period_year">Рік</string>
+    <string name="period_all">Увесь час</string>
+    <string name="period_label_month">Цей місяць</string>
+    <string name="period_label_quarter">Цей квартал</string>
+    <string name="period_label_year">За %1$d рік</string>
+    <string name="period_label_all">За весь час</string>
+
+    <!-- Fuel & Powertrain -->
+    <string name="fuel_petrol">Бензин</string>
+    <string name="fuel_diesel">Дизель</string>
+    <string name="fuel_lpg">Газ (LPG)</string>
+    <string name="fuel_cng">Метан (CNG)</string>
+    <string name="fuel_electric">Електро</string>
+
+    <string name="powertrain_petrol">Бензин</string>
+    <string name="powertrain_diesel">Дизель</string>
+    <string name="powertrain_bifuel_lpg">Газ (LPG) + Бензин</string>
+    <string name="powertrain_bifuel_cng">Метан (CNG) + Бензин</string>
+    <string name="powertrain_hybrid">Гібрид (HEV)</string>
+    <string name="powertrain_phev">Плагін-гібрид (PHEV)</string>
+    <string name="powertrain_electric">Електромобіль (EV)</string>
+
+    <!-- Driving modes -->
+    <string name="mode_mixed">Змішаний</string>
+    <string name="mode_city">Місто</string>
+    <string name="mode_highway">Траса</string>
+    <string name="mode_offroad">Бездоріжжя</string>
+
+    <!-- Seasons -->
+    <string name="season_winter">Зима</string>
+    <string name="season_spring">Весна</string>
+    <string name="season_summer">Літо</string>
+    <string name="season_autumn">Осінь</string>
+
+    <!-- Expense categories -->
+    <string name="cat_maintenance">ТО / Масло</string>
+    <string name="cat_lpg_service">ТО ГБО</string>
+    <string name="cat_repair">Ремонт</string>
+    <string name="cat_tires">Шини / Диски</string>
+    <string name="cat_insurance">Страхування</string>
+    <string name="cat_tax_fines">Податки / Штрафи</string>
+    <string name="cat_wash_care">Мийка / Догляд</string>
+    <string name="cat_parking_tolls">Паркінг / Дороги</string>
+    <string name="cat_accessories">Аксесуари</string>
+    <string name="cat_other">Інше</string>
+
+    <!-- Common -->
+    <string name="save">Зберегти</string>
+    <string name="cancel">Скасувати</string>
+    <string name="delete">Видалити</string>
+    <string name="edit">Змінити</string>
+    <string name="add">Додати</string>
+    <string name="all">Усі</string>
+    <string name="ok">OK</string>
+    <string name="back">Назад</string>
+    <string name="done">Готово</string>
+    <string name="no_data">Даних поки немає</string>
+    <string name="search_hint">Пошук за АЗС, назвою, нотатками…</string>
+
+    <!-- Onboarding & Garage -->
+    <string name="welcome_title">Вітаємо в AutoPulse</string>
+    <string name="welcome_subtitle">Додайте перше авто або перенесіть історію з prado-fuel чи «Паливоміра».</string>
+    <string name="add_vehicle">Додати авто</string>
+    <string name="edit_vehicle">Редагувати авто</string>
+    <string name="garage_title">Мій гараж</string>
+    <string name="vehicle_name">Назва авто</string>
+    <string name="vehicle_name_hint">напр. Prado 150, Civic, Model 3</string>
+    <string name="vehicle_make">Марка (необов\'язково)</string>
+    <string name="vehicle_model">Модель (необов\'язково)</string>
+    <string name="vehicle_year">Рік</string>
+    <string name="vehicle_plate">Держномер</string>
+    <string name="powertrain_label">Тип силової установки</string>
+    <string name="currency_label">Валюта</string>
+    <string name="distance_unit_label">Одиниці відстані</string>
+    <string name="volume_unit_label">Одиниці пального</string>
+    <string name="savings_settings_title">База для розрахунку економії ГБО / EV</string>
+    <string name="baseline_petrol_label">Базова витрата на бензині (л/100 км)</string>
+    <string name="reference_petrol_price_label">Орієнтовна ціна бензину</string>
+    <string name="conversion_cost_label">Вартість встановлення ГБО</string>
+    <string name="delete_vehicle_title">Видалити авто?</string>
+    <string name="delete_vehicle_msg">Усі заправки, витрати й нагадування цього авто будуть видалені назавжди.</string>
+
+    <!-- Dashboard -->
+    <string name="total_ownership_cost">Загальні витрати на авто</string>
+    <string name="fuel_cost_label">Пальне</string>
+    <string name="service_cost_label">ТО та витрати</string>
+    <string name="real_cost_per_unit">Реальна вартість 1 %1$s</string>
+    <string name="fuel_only_cost">Лише пальне</string>
+    <string name="tco_total_cost">Повна (TCO)</string>
+    <string name="consumption_title">Витрата (%1$s)</string>
+    <string name="vs_previous">до мин.</string>
+    <string name="anomaly_title">Витрата зросла на +%1$d%%</string>
+    <string name="anomaly_subtitle">Останні заправки %1$s проти базових %2$s. Перевірте фільтри, тиск у шинах або налаштування ГБО.</string>
+    <string name="savings_title">Економія</string>
+    <string name="savings_subtitle">Зекономлено %1$s (%2$d%%) проти бензину</string>
+    <string name="payback_label">Окупність ГБО: %1$d%%</string>
+    <string name="forecast_title">Прогноз</string>
+    <string name="next_refill">Наступна заправка</string>
+    <string name="daily_mileage">Пробіг за день</string>
+    <string name="avg_refill">Середня заправка</string>
+    <string name="trip_calc_short">Поїздка</string>
+    <string name="upcoming_service">Найближче ТО</string>
+    <string name="recent_activity">Останні події</string>
+    <string name="see_all">Усі</string>
+    <string name="btn_add_refill">Заправка</string>
+    <string name="btn_scan_receipt">Чек</string>
+    <string name="btn_add_expense">ТО / Витрата</string>
+    <string name="backup_due_title">Час зробити резервну копію</string>
+    <string name="backup_due_msg">Понад 30 днів без бекапу. Натисніть, щоб зберегти копію.</string>
+
+    <!-- Edit Refill & OCR -->
+    <string name="new_refill">Нова заправка</string>
+    <string name="edit_refill">Редагування заправки</string>
+    <string name="scan_receipt_btn">Сканувати чек (OCR)</string>
+    <string name="take_photo">Камера</string>
+    <string name="pick_gallery">Галерея</string>
+    <string name="ocr_scanning">Розпізнаємо чек…</string>
+    <string name="ocr_success">Чек розпізнано — перевірте дані</string>
+    <string name="ocr_partial">Розпізнано частково — перевірте поля</string>
+    <string name="ocr_failed">Не вдалося зчитати цифри з чека</string>
+    <string name="quantity_label">Кількість</string>
+    <string name="total_sum_label">Сума</string>
+    <string name="unit_price_label">Ціна / %1$s</string>
+    <string name="auto_calc_hint">Введіть суму з чека — ціна за одиницю порахується сама (і навпаки)</string>
+    <string name="odometer_label">Одометр</string>
+    <string name="last_odometer_hint">Останній: %1$s</string>
+    <string name="odometer_lower_warn">Менше за останній показник (%1$s). Якщо додаєте стару заправку — усе гаразд.</string>
+    <string name="full_tank_label">Повний бак / повний заряд</string>
+    <string name="full_tank_hint">Потрібно для точного розрахунку витрати</string>
+    <string name="missed_prev_label">Пропущена попередня заправка</string>
+    <string name="missed_prev_hint">Акуратно скидає поточний цикл витрати</string>
+    <string name="station_label">АЗС / Зарядна станція</string>
+    <string name="driving_mode_label">Режим їзди</string>
+    <string name="comment_label">Коментар (необов\'язково)</string>
+    <string name="delete_refill_title">Видалити заправку?</string>
+    <string name="delete_refill_msg">Запис буде видалено назавжди.</string>
+
+    <!-- Edit Expense -->
+    <string name="new_expense">Нове ТО / Витрата</string>
+    <string name="edit_expense">Редагування витрати</string>
+    <string name="expense_title_label">Назва</string>
+    <string name="expense_title_hint">напр. Заміна масла, ТО ГБО, ОСЦПВ</string>
+    <string name="expense_amount_label">Сума</string>
+    <string name="expense_category_label">Категорія</string>
+    <string name="service_provider_label">СТО / Постачальник (необов\'язково)</string>
+    <string name="delete_expense_title">Видалити витрату?</string>
+    <string name="delete_expense_msg">Запис буде видалено назавжди.</string>
+
+    <!-- Logbook -->
+    <string name="logbook_title">Журнал</string>
+    <string name="filter_all">Усе</string>
+    <string name="filter_refills">Пальне</string>
+    <string name="filter_expenses">ТО / Витрати</string>
+    <string name="badge_partial">Часткова</string>
+    <string name="badge_missed">Пропуск</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Аналітика</string>
+    <string name="chart_monthly_tco">Витрати по місяцях (Пальне + ТО)</string>
+    <string name="chart_consumption_trend">Витрата від повного до повного та тренд</string>
+    <string name="chart_cost_per_km">Вартість 1 %1$s (Пальне vs TCO)</string>
+    <string name="chart_price_history">Динаміка цін пального</string>
+    <string name="chart_tap_hint">Натисніть або проведіть по графіку для деталей</string>
+    <string name="seasonality_title">Сезонність (Зима vs Літо)</string>
+    <string name="stations_title">Рейтинг АЗС</string>
+    <string name="driving_modes_title">За режимом їзди</string>
+    <string name="expense_breakdown_title">Структура витрат на ТО</string>
+    <string name="range_6m">6 міс</string>
+    <string name="range_12m">12 міс</string>
+    <string name="range_all">Усе</string>
+
+    <!-- Service & Reminders -->
+    <string name="service_title">ТО та нагадування</string>
+    <string name="add_reminder">Додати нагадування</string>
+    <string name="edit_reminder">Редагувати нагадування</string>
+    <string name="reminder_title_label">Назва регламентної роботи</string>
+    <string name="reminder_interval_km">Інтервал (пробіг)</string>
+    <string name="reminder_interval_months">Інтервал (місяці)</string>
+    <string name="reminder_next_odo">Наступний одометр</string>
+    <string name="reminder_next_date">Наступна дата</string>
+    <string name="mark_done">Виконано</string>
+    <string name="mark_done_dialog_title">Позначити ТО виконаним</string>
+    <string name="mark_done_cost_hint">Вартість (необов\'язково — додасться у витрати)</string>
+    <string name="status_overdue">Прострочено</string>
+    <string name="status_due_soon">Скоро</string>
+    <string name="status_ok">В нормі</string>
+    <string name="remaining_km">Залишилось %1$s</string>
+    <string name="overdue_km">Прострочено на %1$s</string>
+    <string name="remaining_days">Ще %1$d дн.</string>
+    <string name="overdue_days">Прострочено %1$d дн.</string>
+
+    <!-- Calculator -->
+    <string name="calculator_title">Калькулятор поїздки</string>
+    <string name="distance_label">Відстань</string>
+    <string name="round_trip_label">Туди й назад</string>
+    <string name="passengers_label">Поділити на пасажирів</string>
+    <string name="per_person">З кожного (%1$d)</string>
+    <string name="enter_distance_prompt">Введіть відстань поїздки</string>
+    <string name="with_tco_title">З урахуванням ТО та повної вартості (TCO)</string>
+
+    <!-- More, Backup & Settings -->
+    <string name="more_title">Гараж і налаштування</string>
+    <string name="appearance_title">Оформлення</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_dark">Темна</string>
+    <string name="theme_light">Світла</string>
+    <string name="language_title">Мова</string>
+    <string name="lang_system">Системна</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_en">English</string>
+    <string name="backup_section_title">Резервні копії та експорт</string>
+    <string name="save_json_backup">Зберегти повний бекап (JSON)</string>
+    <string name="save_json_subtitle">Усі авто, заправки, витрати та нагадування</string>
+    <string name="restore_json_backup">Відновити з бекапу (JSON)</string>
+    <string name="restore_json_subtitle">Замінює поточну базу даними з файлу AutoPulse</string>
+    <string name="auto_backup_title">Автобекап за розкладом</string>
+    <string name="auto_backup_subtitle">Автоматично зберігає JSON у вибрану папку (напр. Google Диск / Документи)</string>
+    <string name="select_backup_folder">Обрати папку для автобекапу</string>
+    <string name="export_csv_title">Експорт авто в CSV</string>
+    <string name="export_csv_subtitle">Таблиця для Excel або Google Таблиць</string>
+    <string name="import_section_title">Імпорт історії</string>
+    <string name="import_prado_title">Імпорт із prado-fuel (JSON)</string>
+    <string name="import_prado_subtitle">Переносить заправки у поточне авто без дублікатів</string>
+    <string name="import_legacy_title">Імпорт із «Паливоміра» (.db3)</string>
+    <string name="import_legacy_subtitle">Імпорт старої бази SQLite без дублікатів</string>
+    <string name="notifications_title">Сповіщення про ТО</string>
+    <string name="notifications_subtitle">Щоденна локальна перевірка найближчих та прострочених робіт</string>
+    <string name="last_backup_label">Останній бекап: %1$s</string>
+    <string name="no_backup_yet">Резервну копію ще не створювали</string>
+    <string name="restore_confirm_title">Відновити з бекапу?</string>
+    <string name="restore_confirm_msg">Усі поточні авто та записи будуть замінені даними з файлу.</string>
+    <string name="privacy_footer">AutoPulse · 100% локально на пристрої · Без реклами й трекінгу</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Нагадування ТО</string>
+    <string name="notif_channel_service_desc">Сповіщення про наближення або прострочення обслуговування</string>
+    <string name="notif_service_title">%1$s — Нагадування про ТО</string>
+</resources>
