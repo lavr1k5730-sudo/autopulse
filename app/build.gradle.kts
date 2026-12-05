@@ -32,11 +32,11 @@ android {
         versionName = "1.0.$buildNumber"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        resourceConfigurations += listOf("en", "uk")
     }
 
     androidResources {
         generateLocaleConfig = true
-        localeFilters += listOf("en", "uk")
     }
 
     val releaseStorePath = signingProp("storeFile", "RELEASE_KEYSTORE_PATH")
