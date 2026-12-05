@@ -28,7 +28,8 @@ class ReminderEngineTest {
         val ok = ReminderEngine.evaluate(oil, 105_000, today, zone)
         assertEquals(ReminderUrgency.OK, ok.urgency)
         assertEquals(5_000, ok.kmRemaining)
-        assertEquals(0.5f, ok.progress, 0.02f)
+        // Whichever comes first: 90 days left of 365.25 -> ~75% elapsed (> 50% mileage elapsed)
+        assertEquals(0.75f, ok.progress, 0.02f)
 
         val soon = ReminderEngine.evaluate(oil, 109_600, today, zone)
         assertEquals(ReminderUrgency.DUE_SOON, soon.urgency)
